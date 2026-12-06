@@ -1,0 +1,24 @@
+# Settings to put in your Laravel .env (setup.ps1 does this for you)
+APP_NAME="SSO Login App"
+APP_URL=http://localhost:8000
+APP_TIMEZONE=Asia/Jakarta
+
+QUEUE_CONNECTION=database
+
+# Mailpit (run mailpit.exe, inbox at http://localhost:8025)
+MAIL_MAILER=smtp
+MAIL_SCHEME=null
+MAIL_HOST=127.0.0.1
+MAIL_PORT=1025
+MAIL_USERNAME=null
+MAIL_PASSWORD=null
+MAIL_FROM_ADDRESS="no-reply@ssologin.test"
+MAIL_FROM_NAME="${APP_NAME}"
+
+# Google OAuth (from Google Cloud Console)
+GOOGLE_CLIENT_ID=PASTE_CLIENT_ID_HERE
+GOOGLE_CLIENT_SECRET=PASTE_CLIENT_SECRET_HERE
+GOOGLE_REDIRECT_URI="${APP_URL}/auth/google/callback"
+
+# Task 2: only this email domain may log in. Leave empty to allow any Google account.
+GOOGLE_ALLOWED_DOMAIN=mail.ugm.ac.id
